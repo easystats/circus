@@ -19,8 +19,6 @@ Description: Contains a variety of fitted models and data to
 License: GPL-3
 Depends:
     R (>= 3.5)
-Imports:
-    httr
 Suggests:
     knitr,
     rmarkdown,
