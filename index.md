@@ -18,10 +18,8 @@ Run the following:
 
 You could use the package in your `testthat` block by directly calling
 the models. However, the usual workflow is to directly download them
-from github with the
-[`download_model()`](https://easystats.github.io/circus/reference/download_model.md)
-function in the [`insight`](https://github.com/easystats/insight)
-package:
+from github with the `download_model()` function in the
+[`insight`](https://github.com/easystats/insight) package:
 
 \
 `test_that``(``"my_function_works"``, ``{`\
