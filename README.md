@@ -56,6 +56,11 @@ In order to add models, do the following:
 5.  Upload following files to github: `/data/<yourmodel.rda>`, `data.R`
     and `data.rd`.
 
+If you add a model with more than one response variable (a
+multivariate model), also add a univariate model for each response.
+Methods such as `confint()` work differently for univariate and
+multivariate models, so tests need both.
+
 **Note** When you build or install the package, it is recommended to do
 so with following build-options:
 `R CMD INSTALL --no-multiarch --with-keep.source --no-libs --no-data`.
